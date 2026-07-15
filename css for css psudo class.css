@@ -1,0 +1,39 @@
+.btn{
+    background:black;
+    color:white;
+    padding:10px 20px;
+    transition:0.5s;
+}
+.hover{
+    background:blue;
+}
+.btn:active{
+    background:green;
+}
+.form-box{
+    border:2px solid gray;
+    padding:10px;
+}
+.form-box:focus-within{
+    border-color:blue;
+}
+input:checked+label{
+    color:green;
+    font-weight: bold;
+}
+input:optional{
+    border-left: 4px solid red;
+}
+li:first-child{
+    color: red;
+
+}
+li:nth-chaild(2){
+    color: blue;
+}
+:first-of-type{
+    color:green;
+}
+p:last-of-type{
+    color:blue;
+}
